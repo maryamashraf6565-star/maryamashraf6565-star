@@ -37,7 +37,7 @@ My part: **the change and risk models, their evaluation, and the weekly alert de
 
 ## 📫 Reach me
 
-- LinkedIn: [linkedin.com/in/mariamashraf-075a84317](https://linkedin.com/in/mariamashraf-075a84317)
+- LinkedIn:[ [linkedin.com/in/mariamashraf-075a84317](https://linkedin.com/in/mariamashraf-075a84317)](https://www.linkedin.com/in/mariam-ashraf-075a84317/)
 - Email: maritaha2006@gmail.com
 - Cairo, Egypt
 
